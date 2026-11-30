@@ -368,7 +368,7 @@ r = 진행 × 도로여유 × TTC × 승차감 − 도로이탈 − 충돌 − �
 
 ![충돌 주행](./image/ppo_timeline_collisions.png)
 
-**정책이 받는 입력 영상**
+**정책이 받는 입력 영상 (아래 이미지를 클릭하면 유튜브로 이동)**
 
 [![주행 시연 영상](./image/good_drive.png)](https://youtu.be/UPJONxhYVcw)
 
@@ -378,8 +378,10 @@ r = 진행 × 도로여유 × TTC × 승차감 − 도로이탈 − 충돌 − �
 
 ![result](./image/result.png)
 
+(아래 이미지를 클릭하면 유튜브로 이동) 
 [![주행 시연 영상](./image/server.png)](https://www.youtube.com/watch?v=SKpdMSxwqyo)
 
+(아래 이미지를 클릭하면 유튜브로 이동)
 [![주행 시연 영상](./image/server-top.png)](https://www.youtube.com/watch?v=ZYpjG0yqkpw)
 
 ## 5.1 충돌 원인 전수조사
