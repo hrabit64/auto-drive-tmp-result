@@ -422,7 +422,6 @@ r = 진행 × 도로여유 × TTC × 승차감 − 도로이탈 − 충돌 − �
 
 ![서버 프레임](./image/server_scurve_frames.png)
 
-영상: `mp4/server_camera_1639759687.mp4`, `mp4/server_topview_1639759687.mp4`
 
 ## 5.3 정지 종료
 
